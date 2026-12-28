@@ -24,7 +24,7 @@ if (year) year.textContent = new Date().getFullYear();
   const P = '<span class="prompt">ahmed@namur</span><span class="path2">:~$ </span>';
   const lines = [
     { cmd: 'whoami' },
-    { out: 'Ahmed Mebarki — étudiant en Réseau & Système (Namur, Belgique)' },
+    { out: 'Ahmed Mebarki — étudiant en Informatique & Systèmes (Namur, Belgique)' },
     { cmd: 'cat statut.log' },
     { ok: '[OK] Disponible pour un stage' }
   ];
